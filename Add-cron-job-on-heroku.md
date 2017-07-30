@@ -1,4 +1,4 @@
-You can find **Heroku Scheduler** either on app detail page.
+You can find **Heroku Scheduler** either on app Overview or Resources page.
 
 ![](https://raw.githubusercontent.com/saiday/JonSnow/master/doc/heroku-scheduler.png)
 
